@@ -1,0 +1,15 @@
+.env
+*.env.local
+consume/*
+!consume/.gitkeep
+export/*
+!export/.gitkeep
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+*.log
